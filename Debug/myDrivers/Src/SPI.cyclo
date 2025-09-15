@@ -1,0 +1,14 @@
+../myDrivers/Src/SPI.c:21:13:SPI_CloseISR_TX	1
+../myDrivers/Src/SPI.c:40:13:SPI_CloseISR_RX	1
+../myDrivers/Src/SPI.c:59:13:SPI_TransmitHelper_16Bits	2
+../myDrivers/Src/SPI.c:82:13:SPI_TransmitHelper_8Bits	2
+../myDrivers/Src/SPI.c:105:13:SPI_ReceiveHelper_16Bits	2
+../myDrivers/Src/SPI.c:128:13:SPI_ReceiveHelper_8Bits	2
+../myDrivers/Src/SPI.c:151:6:SPI_Init	1
+../myDrivers/Src/SPI.c:176:6:SPI_PeriphCmd	2
+../myDrivers/Src/SPI.c:203:6:SPI_TransmitData	7
+../myDrivers/Src/SPI.c:251:6:SPI_TransmitData_IT	3
+../myDrivers/Src/SPI.c:276:6:SPI_InterruptHandler	5
+../myDrivers/Src/SPI.c:314:6:SPI_ReceiveData	6
+../myDrivers/Src/SPI.c:356:6:SPI_ReceiveData_IT	3
+../myDrivers/Src/SPI.c:390:16:SPI_GetFlagStatus	1

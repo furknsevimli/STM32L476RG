@@ -1,0 +1,12 @@
+../myDrivers/Src/USART.c:10:13:CloseUSART_ISR_TX	16	static
+../myDrivers/Src/USART.c:19:13:CloseUSART_ISR_RX	16	static
+../myDrivers/Src/USART.c:29:13:USART_SendWith_IT	24	static
+../myDrivers/Src/USART.c:54:13:USART_ReceiveWith_IT	24	static
+../myDrivers/Src/USART.c:114:6:USART_Init	40	static
+../myDrivers/Src/USART.c:198:6:USART_TransmitData	32	static
+../myDrivers/Src/USART.c:236:6:USART_ReceiveData	32	static
+../myDrivers/Src/USART.c:290:6:USART_TransmitData_IT	32	static
+../myDrivers/Src/USART.c:306:6:USART_ReceiveData_IT	32	static
+../myDrivers/Src/USART.c:332:6:USART_PeriphCmd	16	static
+../myDrivers/Src/USART.c:355:18:USART_GetFlagStatus	16	static
+../myDrivers/Src/USART.c:361:6:USART_InterruptHandler	24	static

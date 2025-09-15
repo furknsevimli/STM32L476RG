@@ -1,0 +1,4 @@
+../myDrivers/Src/RCC.c:14:10:RCC_GetSystemClock	3
+../myDrivers/Src/RCC.c:34:10:RCC_GetHClock	1
+../myDrivers/Src/RCC.c:52:10:RCC_GetPClock1	1
+../myDrivers/Src/RCC.c:71:10:RCC_GetPClock2	1
